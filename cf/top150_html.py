@@ -1,7 +1,8 @@
 """python3 cf/top150_html.py: rebuild cf/top150.html and ledger/data/top150.js.
 
-Reads the list in cf/top150.md and each solution cf/<Name>.cpp, where Name is
-the title with every run of non-alphanumeric characters turned into "_".
+Reads the list in cf/top150.md, each solution cf/<Name>.cpp and its notes
+cf/<Name>.md, where Name is the title with every run of non-alphanumeric
+characters turned into "_".
 Run it again after adding or changing a solution.
 """
 import html, re, sys
@@ -19,12 +20,12 @@ def anchor(title):
     return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
 
 
-def header_part(code, number):
-    # the comment lines under "// <number>. <heading>" up to the next numbered heading
-    m = re.search(r"^// %d\. [^\n]*\n((?://    [^\n]*\n)+)" % number, code, re.M)
+def header_part(notes, number):
+    # the indented lines under "<number>. <heading>" up to the next numbered heading
+    m = re.search(r"^%d\. [^\n]*\n((?:   [^\n]*\n)+)" % number, notes, re.M)
     if not m:
         return ""
-    return " ".join(line[2:].strip() for line in m.group(1).splitlines())
+    return " ".join(line.strip() for line in m.group(1).splitlines())
 
 
 def big_o(text):
@@ -62,16 +63,17 @@ for sec, ps in sections:
     body.append(f'<h2 id="{anchor(sec)}">{html.escape(sec)}</h2>')
     for num, title, url, diff in ps:
         code = (cf / file_name(title)).read_text()
+        notes = (cf / file_name(title)).with_suffix(".md").read_text()
         a = anchor(title)
         body.append(
             f'<details id="{a}"><summary><b>{num}.</b> {html.escape(title)} '
             f'<span class="d {diff.lower()}">{diff}</span></summary>'
             f'<p><a href="{url}">LeetCode</a> · <code>cf/{file_name(title)}</code></p>'
-            f'<pre>{html.escape(code)}</pre></details>')
-        key = header_part(code, 4)
+            f'<pre>{html.escape(notes)}</pre><pre>{html.escape(code)}</pre></details>')
+        key = header_part(notes, 4)
         rows.append({"name": f"{num}. {title}", "anchor": a, "fam": sec,
                      "inv": html.escape(key[:160] + ("…" if len(key) > 160 else "")),
-                     "time": html.escape(big_o(header_part(code, 6)))})
+                     "time": html.escape(big_o(header_part(notes, 6)))})
 
 n = sum(len(ps) for _, ps in sections)
 page = f"""<!doctype html>
@@ -109,7 +111,7 @@ pre {{ background:var(--code); padding:14px; border-radius:6px; overflow:auto; f
 </nav>
 <main>
 <h1>Top Interview 150 · solutions</h1>
-<p class="mute">{n} problems in study-plan order. Click a problem to open its code. Each file starts with the question and the 6-step header.</p>
+<p class="mute">{n} problems in study-plan order. Click a problem to open its code. Each problem shows its notes, then its code.</p>
 <input id="q" placeholder="filter by number or title" autofocus>
 {''.join(body)}
 </main>
