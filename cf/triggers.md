@@ -1,1 +1,2 @@
 1874C Jellyfish and EVA | framework: roads only go forward, f(v) = chance from v, from n down | concept: always pick the best child | tactic: p(k, j) = chance of ending at the j-th best of k roads, depends only on k and j | form: i -> end, rec(node) | miss: gap
+509F Progress Monitoring | framework: every subtree is a contiguous block of b | concept: siblings are visited in increasing order | tactic: f(l,r) = ways b[l..r] is a forest | form: f(l,r) = sum f(l+1,k) * f(k+1,r) when b[k+1] > b[l], O(n^3) | miss: observation
