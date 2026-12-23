@@ -121,7 +121,7 @@ stnode query(ll id , ll l , ll r , ll lq , ll rq)
 }
 
 // set every element from lq to rq to val
-void assign(ll id , ll l , ll r , ll lq , ll rq , ll val)
+void paint(ll id , ll l , ll r , ll lq , ll rq , ll val)
 {
     push(id , l , r) ;
     if(rq < l || lq > r) return ;
@@ -133,8 +133,8 @@ void assign(ll id , ll l , ll r , ll lq , ll rq , ll val)
         return ;
     }
     ll mid = l + (r - l) / 2 ;
-    assign(2 * id , l , mid , lq , rq , val) ;
-    assign(2 * id + 1 , mid + 1 , r , lq , rq , val) ;
+    paint(2 * id , l , mid , lq , rq , val) ;
+    paint(2 * id + 1 , mid + 1 , r , lq , rq , val) ;
     st[id] = merge(st[2 * id] , st[2 * id + 1]) ;
 }
 
