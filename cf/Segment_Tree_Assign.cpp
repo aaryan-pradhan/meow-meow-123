@@ -91,7 +91,6 @@ void build(ll id , ll l , ll r)
     st[id] = merge(st[2 * id] , st[2 * id + 1]) ;
 }
 
-// add val to every element from lq to rq
 void update(ll id , ll l , ll r , ll lq , ll rq , ll val)
 {
     push(id , l , r) ;
@@ -108,7 +107,6 @@ void update(ll id , ll l , ll r , ll lq , ll rq , ll val)
     st[id] = merge(st[2 * id] , st[2 * id + 1]) ;
 }
 
-// sum , mini , maxi of lq to rq
 stnode query(ll id , ll l , ll r , ll lq , ll rq)
 {
     push(id , l , r) ;
@@ -120,7 +118,6 @@ stnode query(ll id , ll l , ll r , ll lq , ll rq)
     return merge(x , y) ;
 }
 
-// set every element from lq to rq to val
 void paint(ll id , ll l , ll r , ll lq , ll rq , ll val)
 {
     push(id , l , r) ;
@@ -139,7 +136,6 @@ void paint(ll id , ll l , ll r , ll lq , ll rq , ll val)
 }
 
 
-// first position from lq onwards with value >= x , -1 if none
 ll first(ll id , ll l , ll r , ll lq , ll x)
 {
     push(id , l , r) ;
