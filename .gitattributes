@@ -1,0 +1,4 @@
+# Revision pages are notes, so keep them out of the language stats.
+*.html linguist-documentation
+ledger/** linguist-documentation
+prob/viz.js linguist-documentation
