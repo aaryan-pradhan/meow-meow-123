@@ -10,3 +10,4 @@
 | 1205A | Almost Equal | The sums can only go s, s+1, s, s+1, and s is whole only for odd n; pair up 1 2, 4 3, 5 6, 8 7, alternating which goes first. |
 | 1676E | Eating Queries | Very simple sort, biggest first, then binary search on the prefix sum. |
 | 363B | Fence | Typical two pointer with tail and head: always store the minimum and its index, no overwrites on a tie. |
+| 433B | Kuriyama Mirai's Stones | Looks like a double segment tree, but two prefix sums do it: one on the original order, one after sorting. |
