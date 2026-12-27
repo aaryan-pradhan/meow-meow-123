@@ -11,3 +11,4 @@
 | 1676E | Eating Queries | Very simple sort, biggest first, then binary search on the prefix sum. |
 | 363B | Fence | Typical two pointer with tail and head: always store the minimum and its index, no overwrites on a tie. |
 | 433B | Kuriyama Mirai's Stones | Looks like a double segment tree, but two prefix sums do it: one on the original order, one after sorting. |
+| 1343C | Alternating Subsequence | Split into runs of the same sign and take the biggest element of every run, since the length is crucial. |
