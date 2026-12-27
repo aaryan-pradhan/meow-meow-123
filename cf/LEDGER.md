@@ -12,3 +12,4 @@
 | 363B | Fence | Typical two pointer with tail and head: always store the minimum and its index, no overwrites on a tie. |
 | 433B | Kuriyama Mirai's Stones | Looks like a double segment tree, but two prefix sums do it: one on the original order, one after sorting. |
 | 1343C | Alternating Subsequence | Split into runs of the same sign and take the biggest element of every run, since the length is crucial. |
+| 279B | Books | Two pointers: if we can read books L to R, then we can definitely read L+1 to R, so head never moves back. |
