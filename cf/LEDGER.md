@@ -6,3 +6,4 @@
 | 1263A | Sweet Problem | Always eat from the two biggest piles; what is left over is always from the maximum, so count how many partners the big pile has. |
 | 1174A | Ehab Fails to Be Thanos | If all numbers are the same it cannot happen; otherwise just sort the array. |
 | 1221B | Knights | White knight on white, black knight on black: the alternate pattern makes every position a knight attacks hold the other colour. |
+| 1173B | Nauuo and Chess | 1 and n are the hardest pair and the diagonal gives at most 2(m-1), so binary search on m, then place the pieces along the L shape. |
