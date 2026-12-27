@@ -9,3 +9,4 @@
 | 1173B | Nauuo and Chess | 1 and n are the hardest pair and the diagonal gives at most 2(m-1), so binary search on m, then place the pieces along the L shape. |
 | 1205A | Almost Equal | The sums can only go s, s+1, s, s+1, and s is whole only for odd n; pair up 1 2, 4 3, 5 6, 8 7, alternating which goes first. |
 | 1676E | Eating Queries | Very simple sort, biggest first, then binary search on the prefix sum. |
+| 363B | Fence | Typical two pointer with tail and head: always store the minimum and its index, no overwrites on a tie. |
