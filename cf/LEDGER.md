@@ -13,3 +13,4 @@
 | 433B | Kuriyama Mirai's Stones | Looks like a double segment tree, but two prefix sums do it: one on the original order, one after sorting. |
 | 1343C | Alternating Subsequence | Split into runs of the same sign and take the biggest element of every run, since the length is crucial. |
 | 279B | Books | Two pointers: if we can read books L to R, then we can definitely read L+1 to R, so head never moves back. |
+| 1324D | Pair of Topics | Only d = a - b matters and order is irrelevant, so sort; for every i binary search the first j with d_i + d_j > 0, and j to n all count. |
