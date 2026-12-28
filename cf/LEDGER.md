@@ -16,3 +16,4 @@
 | 1324D | Pair of Topics | Only d = a - b matters and order is irrelevant, so sort; for every i binary search the first j with d_i + d_j > 0, and j to n all count. |
 | 1462D | Add to Neighbour and Remove | Only the divisors of the sum matter; test them from the smallest, keep adding until x, and the first one that holds gives n - groups. |
 | 1399D | Binary String To Subsequences | Store the names of the teams ending in 0 and the teams ending in 1 in two deques; pop from the opposite one, push into the other, and open a new team if it is empty. |
+| 1398C | Good Subarrays | pre[R] - R must equal pre[L-1] - (L-1), so count the equal pairs in the pre[k] - k array with a frequency map and nC2; do not miss the 0th term. |
