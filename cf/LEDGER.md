@@ -18,3 +18,4 @@
 | 1399D | Binary String To Subsequences | Store the names of the teams ending in 0 and the teams ending in 1 in two deques; pop from the opposite one, push into the other, and open a new team if it is empty. |
 | 1398C | Good Subarrays | pre[R] - R must equal pre[L-1] - (L-1), so count the equal pairs in the pre[k] - k array with a frequency map and nC2; do not miss the 0th term. |
 | 1779C | Least Prefix Sum | Right of m every sum a[m+1..k] must be >= 0, left of m every sum a[k+1..m] must be <= 0; walk, store the negatives in a priority queue, and when the sum breaks flip the most negative one (most positive on the left); a[1] never matters. |
+| 466C | Number of Ways | Solve the two equations: pre[L-1] = pre[n]/3 and pre[R] = 2*pre[n]/3 (0 if pre[n] is not divisible by 3); store the positions of both and binary search how many R come after each L. If pre[n] = 0 it is a separate case: count the zeros in pre without the nth one and do nC2. |
