@@ -21,3 +21,4 @@
 | 466C | Number of Ways | Solve the two equations: pre[L-1] = pre[n]/3 and pre[R] = 2*pre[n]/3 (0 if pre[n] is not divisible by 3); store the positions of both and binary search how many R come after each L. If pre[n] = 0 it is a separate case: count the zeros in pre without the nth one and do nC2. |
 | 1574A | Regular Bracket Sequences | print(k) prints k opens and k closes; move k from 0 to n-1 and print(k) then print(n-k), so the number of opens at the start is always different. |
 | 1374C | Move Brackets | Put the brackets in a deque; a closing bracket cuts an opening one at the back (+1 and -1 add to 0). What is left is closing brackets then opening ones, so pop the closing ones from the front and count them: those move to the end. |
+| 1023C | Bracket Subsequence | Exactly k/2 open brackets are needed, so take the first k/2 as soon as they come and skip the rest; take every closing bracket as it comes, and stop at k characters. |
