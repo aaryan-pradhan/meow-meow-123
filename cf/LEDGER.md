@@ -26,3 +26,4 @@
 | 26B | Regular Bracket Sequence | Open brackets wait, and a closing one pairs with any that is waiting. A closing one with nothing waiting is useless, and so are the opens still waiting at the end: throw both away. |
 | 990C | Bracket Sequences Concatenation Problem | Cut every string down to what is left. A close before an open can never be saved, so throw it away; the rest become numbers (+2, -1, 0), and the question is only how many pairs add to 0. |
 | 797C | Minimal string | Ask the top of the stack every time: is a better character still coming? If yes, wait; if no, it is the best one, so pop it. A count of the 26 letters still left answers the question. |
+| 5C | Longest Regular Bracket Sequence | The stack stores the index, so every close knows directly where its open is: that is the shortest piece ending at j. The longest piece is that plus one jump back, to the longest piece ending just before it. |
