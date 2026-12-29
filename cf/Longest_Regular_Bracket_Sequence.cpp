@@ -26,7 +26,7 @@ void solve()
     s = " " + s ;
 
     vector<ll> dp1(n + 1 , 0) ;
-    // return the biggest i such that s[i..j] is balanced
+    // dp1[j] = the biggest i such that s[i..j] is balanced , 0 if there is no such i
     stack<pair<char,ll>> st ;
     for(ll j = 1 ; j <= n ; j++)
     {
@@ -55,7 +55,7 @@ void solve()
         }
     }
     vector < ll > dp2(n+1, 0) ;
-    // longest substring that ends at j
+    // dp2[j] = length of the longest balanced substring that ends at j , 0 if there is none
 
     for(ll j = 1 ; j <= n ; j++)
     {
