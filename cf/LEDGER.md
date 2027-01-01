@@ -38,3 +38,4 @@
 | 1A | Theatre Square | Put the tiles on a grid from (0, 0). One row needs ceil(n / a) tiles and one column needs ceil(m / a), so multiply them. |
 | 4A | Watermelon | Odd is always NO. An even number is 2 plus the rest, so only 2 does not work. |
 | 71A | Way Too Long Words | If the length n is more than 10, print s[0], n - 2, s[n - 1]. |
+| 158A | Next Round | Loop over every i and count it if a[i] is at least the kth score and a[i] is positive. |
