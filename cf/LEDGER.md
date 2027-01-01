@@ -37,3 +37,4 @@
 | 706D | Vasiliy's Multiset | Direct application of the bit trie template: put x in, take x out, and the largest x XOR y is the last one in order, kth(x , t[1].cnt). |
 | 1A | Theatre Square | Put the tiles on a grid from (0, 0). One row needs ceil(n / a) tiles and one column needs ceil(m / a), so multiply them. |
 | 4A | Watermelon | Odd is always NO. An even number is 2 plus the rest, so only 2 does not work. |
+| 71A | Way Too Long Words | If the length n is more than 10, print s[0], n - 2, s[n - 1]. |
