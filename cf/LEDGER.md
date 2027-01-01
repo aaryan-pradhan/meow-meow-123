@@ -42,3 +42,4 @@
 | 271A | Beautiful Year | Store all 4-digit years with different digits, then binary search for the first one bigger than y. |
 | 231A | Team | Add the three numbers. If the sum is 2 or more, they write it, so ans += 1. |
 | 339A | Helpful Maths | Sort the digits, put a plus after each one, then delete the last plus. |
+| 110A | Nearly Lucky Number | The count is bounded, so very few lucky numbers matter. Just check if the count is in that set. |
