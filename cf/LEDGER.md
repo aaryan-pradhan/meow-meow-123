@@ -36,3 +36,4 @@
 | 1326D2 | Prefix-Suffix Palindrome (Hard version) | Match the letters from both ends, pop them from a deque while they are equal. The middle that is left must itself be a palindrome, so keep its longest palindrome from the front or from the back. Find it with the prefix function on mid + # + reversed mid. |
 | 706D | Vasiliy's Multiset | Direct application of the bit trie template: put x in, take x out, and the largest x XOR y is the last one in order, kth(x , t[1].cnt). |
 | 1A | Theatre Square | Put the tiles on a grid from (0, 0). One row needs ceil(n / a) tiles and one column needs ceil(m / a), so multiply them. |
+| 4A | Watermelon | Odd is always NO. An even number is 2 plus the rest, so only 2 does not work. |
