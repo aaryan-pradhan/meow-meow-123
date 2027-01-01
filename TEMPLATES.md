@@ -40,6 +40,7 @@ the code?".
 | Find `i ≠ j`: `a[i] + a[j] = x` | [Two numbers that add to x](templates/arrays/two-numbers-that-add-to-x.md) | n log n |
 | Min number of groups: each has size `≤ 2` and sum `≤ x` | [Fewest groups of at most two](templates/arrays/fewest-groups-of-at-most-two.md) | n log n |
 | Reorder `a` and `b`: max `a[1]·b[1] + … + a[n]·b[n]` | [Pair two lists for the biggest total](templates/arrays/pair-two-lists-for-the-biggest-total.md) | n log n |
+| Many times: put `y` in or out. For a given `x`: max, min or k-th smallest `x ^ y`, or count `y`: `x ^ y < k` | [Bit trie](templates/arrays/bit-trie.md) | 30 each |
 
 ## Searching
 
