@@ -34,3 +34,4 @@
 | 230A | Dragons | Only dragons with x < s are valid, and among those always take the highest bonus. A priority queue gives it each time; as s grows, more dragons go in. If one is left and none can be fought, it is NO. |
 | 1847C | Vampiric Powers, anyone? | x XOR x is 0, so the duplicate elements cancel and only substrings can ever appear. Make the suffix XORs, put them in a trie and find the max x XOR y. Also compare with each suffix XOR itself. |
 | 1326D2 | Prefix-Suffix Palindrome (Hard version) | Match the letters from both ends, pop them from a deque while they are equal. The middle that is left must itself be a palindrome, so keep its longest palindrome from the front or from the back. Find it with the prefix function on mid + # + reversed mid. |
+| 706D | Vasiliy's Multiset | Direct application of the bit trie template: put x in, take x out, and the largest x XOR y is the last one in order, kth(x , t[1].cnt). |
