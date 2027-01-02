@@ -46,3 +46,4 @@
 | 96A | Football | Use two pointers to get each run of the same team. If the longest run is 7 or more, YES. |
 | 1516C | Baby Ehab Partitions Again | If it can be split, divide everything by 2 until some number is odd, and remove that odd number, so the sum becomes odd. |
 | 1862F | Magic Will Save the World | Unused mana stays, so wait t seconds first and then kill everything. Binary search on t, and the fire left gives the water left. |
+| 983B | XOR-pyramid | val(l , r) = val(l , r - 1) ^ val(l + 1 , r). The best inside l .. r is the largest of val(l , r), best(l , r - 1) and best(l + 1 , r). |
