@@ -44,3 +44,4 @@
 | 339A | Helpful Maths | Sort the digits, put a plus after each one, then delete the last plus. |
 | 110A | Nearly Lucky Number | The count is bounded, so very few lucky numbers matter. Just check if the count is in that set. |
 | 96A | Football | Use two pointers to get each run of the same team. If the longest run is 7 or more, YES. |
+| 1516C | Baby Ehab Partitions Again | If it can be split, divide everything by 2 until some number is odd, and remove that odd number, so the sum becomes odd. |
